@@ -76,7 +76,7 @@ python3 "<SKILL_DIR>/run.py" notes.txt --report > clean.txt
 | `infra-safe` *(default)* | You want infra/debugging context intact. | Timestamps, ports, protocols, status codes, **cloud regions**, generic service names. |
 | `case-summary` | Pasting a case narrative into an AI assistant. | **Product names** (Nomad, Consul, Vault, Terraform…), versions, the technical narrative. |
 
-For HashiCorp runtime debugging (Nomad/Consul/Vault logs and configs),
+For infrastructure debugging (e.g. Nomad/Consul/Vault logs and configs),
 `infra-safe` is usually the right default — it keeps the technical signal while
 removing secrets, IPs, hostnames, and customer identity.
 

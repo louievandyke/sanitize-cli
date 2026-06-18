@@ -2,7 +2,8 @@
 
 A small, local-first CLI that strips secrets and customer-identifying data out of
 support notes, logs, configs (HCL/JSON/YAML/`.env`), and general text — so the
-result is safer to paste into AI tools like Cursor, ChatGPT, Codex, or IBM Bob.
+result is safer to paste into AI tools like Cursor, ChatGPT, Codex, Claude Code,
+or other agent-based coding assistants.
 
 It is built around one idea: **don't blindly replace everything with
 `<REDACTED>`.** Sensitive values are swapped for *stable, typed placeholders*
