@@ -1,0 +1,18 @@
+# Example .sanitizer.yml — copy to your repo root as ".sanitizer.yml" and the
+# `sanitize` command will pick it up automatically (or pass --config <path>).
+
+# Literal customer/org names redacted as <ORG_n>.
+customer_names:
+  - Acme Corp
+  - ExampleBank
+  - Globex
+
+# Custom detectors. `label` is optional and defaults to REDACTED_<NAME>.
+extra_patterns:
+  - name: INTERNAL_CASE_ID
+    regex: "CASE-[0-9]+"
+    label: CASE_ID
+
+# Terms that should never be treated as hostnames.
+allowlist:
+  - my-special-01

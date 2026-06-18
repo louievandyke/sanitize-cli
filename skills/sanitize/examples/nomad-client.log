@@ -1,0 +1,9 @@
+2026-06-17T14:02:11Z [INFO]  client: node registration complete: node_id=8f3c1a2b
+2026-06-17T14:02:12Z [INFO]  client.rpc: connected to server 10.42.1.15:4647
+2026-06-17T14:02:13Z [WARN]  client.rpc: failed to connect to 10.42.1.16:4647: connection refused
+2026-06-17T14:02:14Z [INFO]  client: heartbeat to nomad-server-01.prod.acme.internal succeeded
+2026-06-17T14:02:15Z [ERROR] client.alloc_runner: task "web" failed: exit code 137 (OOM)
+2026-06-17T14:02:16Z [INFO]  client: fetched artifact from https://artifacts.acme.internal/web/v1.4.2.tar.gz
+2026-06-17T14:02:17Z [INFO]  client.consul: registered service in vault.service.consul
+2026-06-17T14:02:18Z [WARN]  egress to 8.8.8.8:443 throttled
+2026-06-17T14:02:19Z [INFO]  vault: using token hvs.CAESIJ1example0token0value0only0fake00000

@@ -1,0 +1,17 @@
+Case 4815162342 — Acme Corp
+
+Customer Acme Corp reported intermittent Nomad allocation failures starting
+2026-06-15. Their setup runs Nomad 1.7.2 and Consul 1.17 across three nodes.
+
+The primary client nomad-client-22.prod.acme.internal could not reach the
+server at 10.42.1.15:4647 (connection refused), while 10.42.1.16:4647 stayed
+healthy. Egress to the public endpoint 8.8.8.8:443 was being throttled.
+
+Reporter: jane.doe@acme.example.com
+Internal ticket: https://acme.atlassian.net/browse/SUP-9921
+
+They shared a Vault token (hvs.CAESIJ1example0token0value0only0fake00000) and an
+AWS key AKIA1234567890ABCDEF in the thread — please rotate.
+
+Error seen in logs:
+  task "web" failed: exit code 137 (OOM)

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.sanitizer.yml
+
+# Local editor/agent settings (not for distribution)
+.claude/

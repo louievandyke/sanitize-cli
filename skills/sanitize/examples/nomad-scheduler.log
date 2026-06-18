@@ -1,0 +1,7 @@
+2026-06-17T15:10:01Z [INFO]  worker: dequeued evaluation: eval_id=aaaaaaaa-1111-2222-3333-444455556666
+2026-06-17T15:10:01Z [INFO]  worker: created deployment: deployment_id=bbbbbbbb-1111-2222-3333-444455556666 job_id=web-app
+2026-06-17T15:10:02Z [INFO]  scheduler: placing alloc: alloc_id=cccccccc-1111-2222-3333-444455556666 node_id=8f3c1a2b
+2026-06-17T15:10:03Z [WARN]  scheduler: alloc_id=cccccccc-1111-2222-3333-444455556666 failed placement on node_id=8f3c1a2b: exhausted nodes
+2026-06-17T15:10:04Z [INFO]  client.alloc_runner: pulling image from registry-1.docker.io for task "web"
+2026-06-17T15:10:05Z [INFO]  worker: updating eval status: eval_id=aaaaaaaa-1111-2222-3333-444455556666 status=complete
+2026-06-17T15:10:06Z [INFO]  http: request GET /v1/job/web-app with NOMAD_TOKEN=4e1f2a3b-7777-8888-9999-aaaabbbbcccc
